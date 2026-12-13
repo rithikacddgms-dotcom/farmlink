@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report a Problem | FarmLink</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="FLHomepage.html">FarmLink</a>
+            <span class="text-white">Report a Problem</span>
+        </div>
+    </nav>
+
+    <div class="container mt-5 mb-5">
+
+        <div class="dashboard-card">
+
+            <h2 class="page-heading mb-4">Report a Problem</h2>
+
+            <p>
+                Help us maintain a safe and trustworthy marketplace.
+                Submit your complaint below.
+            </p>
+
+            <form id="reportForm">
+
+                <div class="mb-3">
+                    <label class="form-label">Report Type</label>
+
+                    <select id="subject" class="form-select" required>
+                        <option value="">Select report type</option>
+                        <option value="Product Complaint">Product Complaint</option>
+                        <option value="Farmer Complaint">Farmer Complaint</option>
+                        <option value="Delivery Complaint">Delivery Complaint</option>
+                        <option value="Fraud Report">Fraud Report</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Reported Product or User</label>
+
+                    <input type="text"
+                           id="reportedItem"
+                           class="form-control"
+                           placeholder="Enter product name or user details"
+                           required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Reason for Complaint</label>
+
+                    <select id="reason" class="form-select" required>
+                        <option value="">Select a reason</option>
+                        <option value="Fake Product">Fake Product</option>
+                        <option value="Incorrect Product Details">Incorrect Product Details</option>
+                        <option value="Poor Product Quality">Poor Product Quality</option>
+                        <option value="Fraudulent Activity">Fraudulent Activity</option>
+                        <option value="Delivery Issue">Delivery Issue</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Describe Your Complaint</label>
+
+                    <textarea id="description"
+                              class="form-control"
+                              rows="5"
+                              maxlength="500"
+                              placeholder="Explain the problem..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-farm">
+                    Submit Report
+                </button>
+
+                <a href="products.html" class="btn btn-secondary">
+                    Cancel
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/report.js"></script>
+
+</body>
+</html>

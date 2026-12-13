@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmLink - Login</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #e8f2ef;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .login-container {
+            background-color: white;
+            width: 100%;
+            max-width: 420px;
+            padding: 40px 28px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            text-align: center;
+            color: #205b46;
+            margin-bottom: 30px;
+            font-size: 25px;
+        }
+
+        label {
+            display: block;
+            font-size: 15px;
+            margin-bottom: 8px;
+            color: #222;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #205b46;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 13px;
+            background-color: #205b46;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background-color: #174532;
+        }
+
+        .register-link {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 14px;
+        }
+
+        .register-link a {
+            color: #205b46;
+        }
+
+        .message {
+            text-align: center;
+            color: #b02a37;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h2>FarmLink Login</h2>
+
+        <form id="loginForm">
+
+            <label for="role">Login As</label>
+            <select id="role" required>
+                <option value="farmer">Farmer</option>
+                <option value="customer">Customer</option>
+                <option value="delivery">Delivery Person</option>
+            </select>
+
+            <label for="username">Username / Mobile Number</label>
+            <input type="text" id="username"
+                   placeholder="Enter username or mobile number"
+                   required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password"
+                   placeholder="Enter password"
+                   required>
+
+            <button type="submit" class="login-btn">
+                Login
+            </button>
+
+            <p id="loginMessage" class="message"></p>
+
+        </form>
+
+        <div class="register-link">
+            New to FarmLink?
+            <a href="registrationpage.html">Register</a>
+        </div>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+
+</body>
+</html>

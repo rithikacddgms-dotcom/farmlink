@@ -1,0 +1,131 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+
+header {
+    background-color: white;
+    padding: 20px 55px;
+    display: flex;
+    align-items: center;
+}
+
+header h2 {
+    color: #28713c;
+    letter-spacing: 2px;
+    font-size: 28px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    flex: 1;
+    min-height: 550px;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5),
+                        rgba(0, 0, 0, 0.5)),
+        url("bg1.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.welcome h1 {
+    color: white;
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.welcome h2 {
+    color: #d7f0c9;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.welcome p {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* GET STARTED BUTTON */
+
+.join-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #28713c;
+    color: white;
+
+    padding: 14px 35px;
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    background-color: #1b512b;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #214e2c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 20px;
+    }
+
+    .welcome {
+        min-height: 500px;
+    }
+
+    .welcome h1 {
+        font-size: 32px;
+    }
+
+    .welcome h2 {
+        font-size: 20px;
+    }
+
+    .welcome p {
+        font-size: 15px;
+    }
+}
+
+
+

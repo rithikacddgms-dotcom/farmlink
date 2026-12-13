@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmLink - Delivery Person Registration</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f1f7f0;
+            padding: 30px 15px;
+        }
+
+        header {
+            text-align: center;
+            background-color: #1b5e20;
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 0 auto 25px;
+            max-width: 850px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #dcedc8;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 850px;
+            margin: auto;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+        }
+
+        h2 {
+            color: #1b5e20;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            color: #2e7d32;
+            font-size: 19px;
+            margin: 25px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e0ebdf;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            font-size: 15px;
+            background-color: #fafafa;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #2e7d32;
+            box-shadow: 0 0 5px rgba(46,125,50,0.25);
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        button {
+            flex: 1;
+            padding: 14px;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            background-color: #2e7d32;
+            color: white;
+        }
+
+        .reset-btn {
+            background-color: #e0e0e0;
+            color: #333;
+        }
+
+        footer {
+            text-align: center;
+            color: #777;
+            margin-top: 25px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 22px;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🌱 FarmLink</h1>
+        <p>Connecting Farmers Directly to Markets</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Delivery Person Registration</h2>
+        <p>Join FarmLink and help deliver fresh products to customers.</p>
+
+        <form id="deliveryForm">
+
+            <h3 class="section-title">Personal Information</h3>
+
+            <div class="form-group">
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mobile">Mobile Number *</label>
+                <input type="tel" id="mobile"
+                       pattern="[6-9][0-9]{9}"
+                       placeholder="Enter 10-digit mobile number"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email">
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Residential Address *</label>
+                <textarea id="address" rows="3" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="district">District *</label>
+                <select id="district" required>
+                    <option value="">Select your district</option>
+                    <option>Coimbatore</option>
+                    <option>Chennai</option>
+                    <option>Madurai</option>
+                    <option>Salem</option>
+                    <option>Erode</option>
+                    <option>Thanjavur</option>
+                    <option>Tiruppur</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <h3 class="section-title">Delivery Information</h3>
+
+            <div class="form-group">
+                <label for="vehicle">Vehicle Type *</label>
+                <select id="vehicle" required>
+                    <option value="">Select vehicle</option>
+                    <option>Two Wheeler</option>
+                    <option>Three Wheeler</option>
+                    <option>Four Wheeler</option>
+                    <option>Bicycle</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="license">Driving Licence Number</label>
+                <input type="text" id="license"
+                       placeholder="Enter licence number if applicable">
+            </div>
+
+            <div class="form-group">
+                <label for="area">Preferred Delivery Area *</label>
+                <input type="text" id="area"
+                       placeholder="Enter your preferred delivery area"
+                       required>
+            </div>
+
+            <h3 class="section-title">Create Your Account</h3>
+
+            <div class="form-group">
+                <label for="password">Create Password *</label>
+                <input type="password" id="password"
+                       minlength="8" required>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm">Confirm Password *</label>
+                <input type="password" id="confirm" required>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="submit-btn">
+                    Register Now
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    Clear Form
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>© 2026 FarmLink | Empowering Farmers, Connecting Markets</p>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/delivery-registration.js"></script>
+
+</body>
+</html>
