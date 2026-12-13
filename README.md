@@ -19,4 +19,3 @@ We all collaborated and built this project together as part of our *Software Dev
 * *Ranjivini* (Ranjivini)
 * *Rohit* (rohitdotrr08)
 * *Sehwag* (sehwag1075)
-*
